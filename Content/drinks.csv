@@ -1,0 +1,7 @@
+id;name_ru;strength(0-10);taste(-2..2);effect_event;unlock_trust;icon_name
+gin_god;Боги-джин;5;1;;0;icon_gin
+hell_rom_tail;Адский ром «Хвостик»;7;-1;;0;icon_rom
+luci_absent;Люци-абсент;9;-1;E04;0;icon_absent
+siren_tears;Слёзы сирены;1;2;E13;20;icon_siren
+ice_tequila;Ледяная текила;6;0;;0;icon_tequila
+rotten_cider;Гнилый сидр;3;-2;E09;0;icon_cider
