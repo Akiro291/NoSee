@@ -1,0 +1,6 @@
+id;title_ru;text_ru;trigger;threshold;once;weight;effect_stat;effect_amount;effect_flag;emotion;moment_id
+E01;Звонок Люциферу;Ая звонит боссу: «Люци, я увольняюсь! Целовать не буду!»;herDrunk;60;true;40;mood;10;fired;happy;M_call
+E03;Лезет в твой браузер;Ая лезет в твой браузер: «О, у тебя стримы? Давай посмотрим!»;herDrunk;40;true;30;;drunk_silly;surprised;M_browser
+E09;Хвост опрокинул стакан;Хвост Аи опрокинул стакан: «Это хвост виноват! Не я!»;herDrunk;70;true;20;mood;-5;tail_accident;angry;M_tail
+E12;Тост «за Люцифера»;Ая поднимает стакан: «За Люцифера! Пусть он заберёт всё, но не этот вечер!»;herDrunk;50;false;30;herDrunk;15;;happy;M_lucifer
+E13;Слёзы радости;Ая плачет от счастья: «Пусть Люцифер заберёт всё, но не этот вечер...»;herDrunk;80;true;50;trust;20;;crying_happy;M_tears
